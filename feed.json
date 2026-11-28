@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.6",
-    "sha256":  "9db24555eca9c3a68d59d3e0f29091a80f67c960a65f5f92ff97aae31b5dbaef",
-    "size":  382640,
-    "published":  "2026-11-28T11:04:14",
-    "notes":  "updater: read the feed through the contents API, raw CDN served the previous build for minutes",
+    "build":  "2026.11.28.7",
+    "sha256":  "09b9713b000fc3039ad93230929a6919abcdedfea09ed5626cb1ce76f5d299a6",
+    "size":  382892,
+    "published":  "2026-11-28T11:06:58",
+    "notes":  "updater: feed via contents API with Invoke-WebRequest; raw CDN and RestMethod both served stale data",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.6/OpenCode-One.zip",
-                    "https://files.catbox.moe/vbnqk3.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.7/OpenCode-One.zip",
+                    "https://files.catbox.moe/hnzucs.zip"
                 ]
 }
