@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.5",
-    "sha256":  "7396418f6855df3d580808552d40b69c20ec28c51dc9298ccc45e53683a195a9",
-    "size":  381756,
-    "published":  "2026-11-28T11:02:43",
-    "notes":  "rotation: a reconnect that keeps the same exit no longer counts as a draw; ipd fast points at ipd rotate",
+    "build":  "2026.11.28.6",
+    "sha256":  "9db24555eca9c3a68d59d3e0f29091a80f67c960a65f5f92ff97aae31b5dbaef",
+    "size":  382640,
+    "published":  "2026-11-28T11:04:14",
+    "notes":  "updater: read the feed through the contents API, raw CDN served the previous build for minutes",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.5/OpenCode-One.zip",
-                    "https://files.catbox.moe/8h3jkm.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.6/OpenCode-One.zip",
+                    "https://files.catbox.moe/vbnqk3.zip"
                 ]
 }
