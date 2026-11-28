@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.10",
-    "sha256":  "2120d738d844337918fb38735b587799b84c48ffe4d2488cfbaa76babaf62baf",
-    "size":  386152,
-    "published":  "2026-11-28T11:38:14",
-    "notes":  "rotation guard: an address that comes back unchanged is never reported as a rotation; ipd status and the rotate log carry the build and the script path; update rewrites the bin forwarders and prunes backups behind Test-Path",
+    "build":  "2026.11.28.11",
+    "sha256":  "b133ffd02cd4e44fd329412336d79d37993dab2d70b23a10febc6342f313685c",
+    "size":  388370,
+    "published":  "2026-11-28T11:48:25",
+    "notes":  "leak line names the process and the remote it leaves to; guard covers opencode-cli as well as OpenCode; the daemon stamps its build and start time so a stale process is visible in ipd status",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.10/OpenCode-One.zip",
-                    "https://files.catbox.moe/as3aa4.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.11/OpenCode-One.zip",
+                    "https://files.catbox.moe/r5go7t.zip"
                 ]
 }
