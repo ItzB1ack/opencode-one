@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.9",
-    "sha256":  "cf2af6a5261ed5a4ad485b8b27271b42fb585cfdf4af50a743491c1660088baa",
-    "size":  383868,
-    "published":  "2026-11-28T11:17:17",
-    "notes":  "ipd.ps1: positional verb dispatch, so a direct ipd.ps1 rotate runs the rotation instead of the resume usage; ipd.ps1 tls pin to system default",
+    "build":  "2026.11.28.10",
+    "sha256":  "2120d738d844337918fb38735b587799b84c48ffe4d2488cfbaa76babaf62baf",
+    "size":  386152,
+    "published":  "2026-11-28T11:38:14",
+    "notes":  "rotation guard: an address that comes back unchanged is never reported as a rotation; ipd status and the rotate log carry the build and the script path; update rewrites the bin forwarders and prunes backups behind Test-Path",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.9/OpenCode-One.zip",
-                    "https://files.catbox.moe/gf7ulx.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.10/OpenCode-One.zip",
+                    "https://files.catbox.moe/as3aa4.zip"
                 ]
 }
