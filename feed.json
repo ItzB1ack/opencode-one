@@ -2,8 +2,8 @@
     "build":  "2026.11.28.1",
     "sha256":  "2b9a02714fbf71e9c55c0e48cfc34479b56f0e5088f87affc2e6fb9f3e7ebae1",
     "size":  380436,
-    "published":  "2026-11-28T10:15:01",
-    "notes":  "first published build: auto-update, TLS fix, OpenCode pinned 2.2.7",
+    "published":  "2026-11-28T10:17:09",
+    "notes":  "auto-update: feed, scheduled task, GitHub release + catbox mirror; installer pins 2.2.7",
     "mirrors":  [
                     "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.1/OpenCode-One.zip",
                     "https://files.catbox.moe/kvb01t.zip"
