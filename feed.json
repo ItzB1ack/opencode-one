@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.2",
-    "sha256":  "b36dce8a2ea136c1f1d581aa40dfcba6db144aee0f61aa898ca672d87739d8f3",
-    "size":  380578,
-    "published":  "2026-11-28T10:32:27",
-    "notes":  "launcher: fall back to the WARP proxy when node.exe is missing, no more held launch",
+    "build":  "2026.11.28.3",
+    "sha256":  "32a1758bfd50c74b9e9b4f7082953678b3f24b974d53293ac8f6dff711b28d3d",
+    "size":  381115,
+    "published":  "2026-11-28T10:49:29",
+    "notes":  "launcher: positional verbs work when oc.ps1 is called directly (restart/renew/status/check/resume), TLS system default",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.2/OpenCode-One.zip",
-                    "https://files.catbox.moe/3cwiny.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.3/OpenCode-One.zip",
+                    "https://files.catbox.moe/hw6ri3.zip"
                 ]
 }
