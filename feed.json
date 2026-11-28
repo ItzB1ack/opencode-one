@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.14",
-    "sha256":  "1918e7e7dccc15f4ddcec1d5f35ac7c978226226596ac26c730b413b0f1ed4a3",
-    "size":  393051,
-    "published":  "2026-11-28T12:34:08",
-    "notes":  "update: temp cleanup no longer prints a red Remove-Item line; the temp path is logged as tmp:",
+    "build":  "2026.11.28.15",
+    "sha256":  "86904d91ffceb90e2d3e67e357aa75e6ec3711e3de784efc50d2960d928289b5",
+    "size":  395317,
+    "published":  "2026-11-28T15:42:05",
+    "notes":  "ipd: quota-aware rotation - each fresh exit is probed, walled ones are burned to the real reset, clean ones marked clean",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.14/OpenCode-One.zip",
-                    "https://files.catbox.moe/hhjsq7.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.15/OpenCode-One.zip",
+                    "https://files.catbox.moe/p0t99m.zip"
                 ]
 }
