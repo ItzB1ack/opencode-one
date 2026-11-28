@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.12",
-    "sha256":  "58a0b58c624cb8b41e07ffe3d60d481e1386200fb74919eb95c07c45081be1b1",
-    "size":  388435,
-    "published":  "2026-11-28T11:51:07",
-    "notes":  "ipd restart: stop and start the daemon in one verb, redirect-safe wait",
+    "build":  "2026.11.28.13",
+    "sha256":  "f35e2a078f915228029386bbe7651c5cd818f40a54f1bac632137c7ff1ef44c4",
+    "size":  392553,
+    "published":  "2026-11-28T12:14:52",
+    "notes":  "limit hit burns the exit by the address-change time, not the last trace read; ipd logs reads the log as UTF-8 so a Cyrillic profile path stops rendering as mojibake",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.12/OpenCode-One.zip",
-                    "https://files.catbox.moe/mdq3co.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.13/OpenCode-One.zip",
+                    "https://files.catbox.moe/u0h2o1.zip"
                 ]
 }
