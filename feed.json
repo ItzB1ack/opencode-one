@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.13",
-    "sha256":  "f35e2a078f915228029386bbe7651c5cd818f40a54f1bac632137c7ff1ef44c4",
-    "size":  392553,
-    "published":  "2026-11-28T12:14:52",
-    "notes":  "limit hit burns the exit by the address-change time, not the last trace read; ipd logs reads the log as UTF-8 so a Cyrillic profile path stops rendering as mojibake",
+    "build":  "2026.11.28.14",
+    "sha256":  "1918e7e7dccc15f4ddcec1d5f35ac7c978226226596ac26c730b413b0f1ed4a3",
+    "size":  393051,
+    "published":  "2026-11-28T12:34:08",
+    "notes":  "update: temp cleanup no longer prints a red Remove-Item line; the temp path is logged as tmp:",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.13/OpenCode-One.zip",
-                    "https://files.catbox.moe/u0h2o1.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.14/OpenCode-One.zip",
+                    "https://files.catbox.moe/hhjsq7.zip"
                 ]
 }
