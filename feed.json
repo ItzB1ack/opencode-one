@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.8",
-    "sha256":  "354594ce9f05391f5c011d6d8cc508546bf0943749a657cdf858103837fb0d42",
-    "size":  383054,
-    "published":  "2026-11-28T11:07:39",
-    "notes":  "updater: feed via contents API, byte[] body decoded; instant visibility after publish",
+    "build":  "2026.11.28.9",
+    "sha256":  "cf2af6a5261ed5a4ad485b8b27271b42fb585cfdf4af50a743491c1660088baa",
+    "size":  383868,
+    "published":  "2026-11-28T11:17:17",
+    "notes":  "ipd.ps1: positional verb dispatch, so a direct ipd.ps1 rotate runs the rotation instead of the resume usage; ipd.ps1 tls pin to system default",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.8/OpenCode-One.zip",
-                    "https://files.catbox.moe/nhk2xo.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.9/OpenCode-One.zip",
+                    "https://files.catbox.moe/gf7ulx.zip"
                 ]
 }
