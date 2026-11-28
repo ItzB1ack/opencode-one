@@ -1,11 +1,11 @@
 {
-    "build":  "2026.11.28.4",
-    "sha256":  "8b1bfbba285394948075766682c01964ac4dc7ae7caa1c76791e2961cebc088a",
-    "size":  381306,
-    "published":  "2026-11-28T10:58:08",
-    "notes":  "renew: rotate under the proxy bridge instead of demanding a full tunnel; egress kind counts 40003 as proxy",
+    "build":  "2026.11.28.5",
+    "sha256":  "7396418f6855df3d580808552d40b69c20ec28c51dc9298ccc45e53683a195a9",
+    "size":  381756,
+    "published":  "2026-11-28T11:02:43",
+    "notes":  "rotation: a reconnect that keeps the same exit no longer counts as a draw; ipd fast points at ipd rotate",
     "mirrors":  [
-                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.4/OpenCode-One.zip",
-                    "https://files.catbox.moe/xefz8a.zip"
+                    "https://github.com/ItzB1ack/opencode-one/releases/download/build-2026.11.28.5/OpenCode-One.zip",
+                    "https://files.catbox.moe/8h3jkm.zip"
                 ]
 }
